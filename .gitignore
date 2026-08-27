@@ -1,0 +1,5 @@
+node_modules/
+zenvoara.db
+zenvoara.db-shm
+zenvoara.db-wal
+.env
