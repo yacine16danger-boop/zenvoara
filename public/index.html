@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ZENVOARA | Business OS</title>
+
+  <meta
+    name="description"
+    content="ZENVOARA is a modern business management workspace."
+  >
+
+  <link rel="stylesheet" href="style.css">
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%236366f1'/%3E%3Cpath d='M25 28h50L25 72h50' fill='none' stroke='white' stroke-width='10' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
+  >
+</head>
+
+<body>
+
+  <!-- LOGIN -->
+
+  <div id="loginScreen" class="login-screen">
+
+    <div class="login-background">
+      <div class="login-orb orb-one"></div>
+      <div class="login-orb orb-two"></div>
+      <div class="login-grid"></div>
+    </div>
+
+    <div class="login-card">
+
+      <div class="login-top">
+
+        <div class="login-brand">
+
+          <div class="brand-logo">
+            <span>Z</span>
+          </div>
+
+          <div class="brand-name">
+            <strong>ZENVOARA</strong>
+            <span>BUSINESS OS</span>
+          </div>
+
+        </div>
+
+        <div class="secure-badge">
+          <span class="secure-dot"></span>
+          SECURE
+        </div>
+
+      </div>
+
+
+      <div class="login-heading">
+
+        <span class="eyebrow">
+          WELCOME BACK
+        </span>
+
+        <h1>
+          Manage your business.
+        </h1>
+
+        <p>
+          Sign in to access your ZENVOARA workspace
+          and manage everything from one place.
+        </p>
+
+      </div>
+
+
+      <form id="loginForm" autocomplete="on">
+
+        <div class="form-field">
+
+          <label for="loginEmail">
+            Email address
+          </label>
+
+          <div class="input-wrap">
+
+            <span class="input-icon">✉</span>
+
+            <input
+              id="loginEmail"
+              type="email"
+              value="admin@zenvoara.com"
+              placeholder="you@company.com"
+              autocomplete="email"
+              required
+            >
+
+          </div>
+
+        </div>
+
+
+        <div class="form-field">
+
+          <div class="password-label">
+
+            <label for="loginPassword">
+              Password
+            </label>
+
+            <span>
+              Secure login
+            </span>
+
+          </div>
+
+          <div class="input-wrap">
+
+            <span class="input-icon">●</span>
+
+            <input
+              id="loginPassword"
+              type="password"
+              value="admin123"
+              placeholder="Enter your password"
+              autocomplete="current-password"
+              required
+            >
+
+            <button
+              type="button"
+              id="togglePassword"
+              class="password-toggle"
+            >
+              Show
+            </button>
+
+          </div>
+
+        </div>
+
+
+        <button
+          class="login-button"
+          type="submit"
+        >
+
+          <span>
+            Sign in to ZENVOARA
+          </span>
+
+          <span class="login-arrow">
+            →
+          </span>
+
+        </button>
+
+
+        <p
+          id="loginError"
+          class="login-error"
+        ></p>
+
+      </form>
+
+
+      <div class="login-divider">
+        <span></span>
+        <p>ZENVOARA WORKSPACE</p>
+        <span></span>
+      </div>
+
+
+      <div class="login-footer">
+
+        <span>
+          © 2026 ZENVOARA
+        </span>
+
+        <span class="footer-dot">
+          •
+        </span>
+
+        <span>
+          Business Management
+        </span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <!-- APPLICATION -->
+
+  <div id="app" class="app hidden">
+
+    <div
+      class="overlay"
+      id="overlay"
+    ></div>
+
+
+    <aside
+      class="sidebar"
+      id="sidebar"
+    >
+
+      <div class="brand">
+
+        <div class="brand-logo">
+          <span>Z</span>
+        </div>
+
+        <div class="brand-text">
+
+          <h2>
+            ZENVOARA
+          </h2>
+
+          <span>
+            BUSINESS OS
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <nav class="navigation">
+
+        <p class="nav-title">
+          MAIN
+        </p>
+
+        <button
+          class="nav-item active"
+          data-page="dashboard"
+        >
+          <span class="nav-icon">⌂</span>
+          <span>Dashboard</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="employees"
+        >
+          <span class="nav-icon">♙</span>
+          <span>Employees</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="tasks"
+        >
+          <span class="nav-icon">✓</span>
+          <span>Tasks</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="projects"
+        >
+          <span class="nav-icon">▣</span>
+          <span>Projects</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="meetings"
+        >
+          <span class="nav-icon">◷</span>
+          <span>Meetings</span>
+        </button>
+
+
+        <p class="nav-title">
+          COMPANY
+        </p>
+
+        <button
+          class="nav-item"
+          data-page="attendance"
+        >
+          <span class="nav-icon">◉</span>
+          <span>Attendance</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="leaves"
+        >
+          <span class="nav-icon">☼</span>
+          <span>Leaves</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="requests"
+        >
+          <span class="nav-icon">✉</span>
+          <span>Requests</span>
+          <span
+            class="notification-number"
+            id="requestCount"
+          >
+            0
+          </span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="problems"
+        >
+          <span class="nav-icon">!</span>
+          <span>Problems</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="ideas"
+        >
+          <span class="nav-icon">✦</span>
+          <span>Ideas</span>
+        </button>
+
+        <button
+          class="nav-item"
+          data-page="analytics"
+        >
+          <span class="nav-icon">↗</span>
+          <span>Analytics</span>
+        </button>
+
+      </nav>
+
+
+      <div class="sidebar-bottom">
+
+        <button
+          class="nav-item"
+          data-page="settings"
+        >
+          <span class="nav-icon">⚙</span>
+          <span>Settings</span>
+        </button>
+
+
+        <button
+          class="logout-button"
+          id="logoutButton"
+        >
+          ↪
+          <span>Sign out</span>
+        </button>
+
+
+        <div class="user-profile">
+
+          <div class="user-avatar">
+            YK
+          </div>
+
+          <div class="user-info">
+
+            <strong id="userName">
+              Administrator
+            </strong>
+
+            <span id="userRole">
+              Company Owner
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+
+    <main class="main">
+
+      <header class="topbar">
+
+        <div class="header-left">
+
+          <button
+            class="mobile-menu"
+            id="mobileMenu"
+          >
+            ☰
+          </button>
+
+          <div>
+
+            <p class="header-small">
+              ZENVOARA · BUSINESS MANAGEMENT
+            </p>
+
+            <h1 id="pageTitle">
+              Dashboard
+            </h1>
+
+          </div>
+
+        </div>
+
+
+        <div class="header-actions">
+
+          <button
+            class="header-button"
+            id="searchButton"
+          >
+            ⌕
+          </button>
+
+          <button
+            class="header-button notification-button"
+            id="notificationButton"
+          >
+            ♢
+            <span></span>
+          </button>
+
+          <div class="header-avatar">
+            YK
+          </div>
+
+        </div>
+
+      </header>
+
+
+      <section id="pageContent"></section>
+
+    </main>
+
+
+    <div
+      class="modal-background"
+      id="modalBackground"
+    >
+
+      <div
+        class="modal"
+        id="modal"
+      ></div>
+
+    </div>
+
+
+    <div id="toastContainer"></div>
+
+  </div>
+
+
+  <script src="app.js"></script>
+
+</body>
+</html>
