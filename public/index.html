@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  
+  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -22,17 +24,26 @@
 
 <body>
 
-  <!-- LOGIN -->
+  <!-- =========================
+       LOGIN
+  ========================== -->
 
   <div id="loginScreen" class="login-screen">
 
     <div class="login-background">
+
       <div class="login-orb orb-one"></div>
+
       <div class="login-orb orb-two"></div>
+
       <div class="login-grid"></div>
+
     </div>
 
+
     <div class="login-card">
+
+      <!-- BRAND -->
 
       <div class="login-top">
 
@@ -43,19 +54,32 @@
           </div>
 
           <div class="brand-name">
-            <strong>ZENVOARA</strong>
-            <span>BUSINESS OS</span>
+
+            <strong>
+              ZENVOARA
+            </strong>
+
+            <span>
+              BUSINESS OS
+            </span>
+
           </div>
 
         </div>
 
+
         <div class="secure-badge">
+
           <span class="secure-dot"></span>
+
           SECURE
+
         </div>
 
       </div>
 
+
+      <!-- HEADING -->
 
       <div class="login-heading">
 
@@ -75,6 +99,8 @@
       </div>
 
 
+      <!-- LOGIN FORM -->
+
       <form id="loginForm" autocomplete="on">
 
         <div class="form-field">
@@ -85,12 +111,13 @@
 
           <div class="input-wrap">
 
-            <span class="input-icon">✉</span>
+            <span class="input-icon">
+              ✉
+            </span>
 
             <input
               id="loginEmail"
               type="email"
-              
               placeholder="you@company.com"
               autocomplete="email"
               required
@@ -103,74 +130,80 @@
 
         <div class="form-field">
 
-          <div class="password-label">
-
-            <label for="loginPassword">
-              Password
-            </label>
-
-            <span>
-              Secure login
-            </span>
-
-          </div>
+          <label for="loginPassword">
+            Password
+          </label>
 
           <div class="input-wrap">
 
-            <span class="input-icon">●</span>
+            <span class="input-icon">
+              🔒
+            </span>
 
             <input
               id="loginPassword"
               type="password"
-              
               placeholder="Enter your password"
               autocomplete="current-password"
               required
             >
-
-            <button
-              type="button"
-              id="togglePassword"
-              class="password-toggle"
-            >
-              Show
-            </button>
 
           </div>
 
         </div>
 
 
-        <button
-          class="login-button"
-          type="submit"
-        >
+        <button type="submit" class="login-button">
+  Sign in
+</button> 
+        <p id="loginError" class="login-error"></p>
 
-          <span>
-            Sign in to ZENVOARA
-          </span>
-
-          <span class="login-arrow">
-            →
-          </span>
-
-        </button>
-
-
-        <p
-          id="loginError"
-          class="login-error"
-        ></p>
+        <button type="button" id="googleSignIn">
+  Sign in with Google
+</button>
 
       </form>
 
 
-      <div class="login-divider">
-        <span></span>
-        <p>ZENVOARA WORKSPACE</p>
-        <span></span>
+      <!-- COMPANY MESSAGE -->
+
+      <div class="company-info">
+
+        <span class="company-badge">
+          ZENVOARA
+        </span>
+
+        <h2>
+          Simplify today.
+          <br>
+          Build tomorrow.
+        </h2>
+
+        <p>
+          ZENVOARA is a modern business management platform
+          designed to help teams organize, manage and grow
+          from one powerful workspace.
+        </p>
+
       </div>
 
+
+      <!-- DIVIDER -->
+
+      <div class="login-divider">
+
+        <span></span>
+
+        <p>
+          ZENVOARA WORKSPACE
+        </p>
+
+        <span></span>
+
+      </div>
+
+
+      <!-- FOOTER -->
 
       <div class="login-footer">
 
@@ -193,7 +226,9 @@
   </div>
 
 
-  <!-- APPLICATION -->
+  <!-- =========================
+       APPLICATION
+  ========================== -->
 
   <div id="app" class="app hidden">
 
@@ -202,6 +237,8 @@
       id="overlay"
     ></div>
 
+
+    <!-- SIDEBAR -->
 
     <aside
       class="sidebar"
@@ -229,50 +266,92 @@
       </div>
 
 
+      <!-- NAVIGATION -->
+
       <nav class="navigation">
 
         <p class="nav-title">
           MAIN
         </p>
 
+
         <button
           class="nav-item active"
           data-page="dashboard"
         >
-          <span class="nav-icon">⌂</span>
-          <span>Dashboard</span>
+
+          <span class="nav-icon">
+            ⌂
+          </span>
+
+          <span>
+            Dashboard
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="employees"
         >
-          <span class="nav-icon">♙</span>
-          <span>Employees</span>
+
+          <span class="nav-icon">
+            ♙
+          </span>
+
+          <span>
+            Employees
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="tasks"
         >
-          <span class="nav-icon">✓</span>
-          <span>Tasks</span>
+
+          <span class="nav-icon">
+            ✓
+          </span>
+
+          <span>
+            Tasks
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="projects"
         >
-          <span class="nav-icon">▣</span>
-          <span>Projects</span>
+
+          <span class="nav-icon">
+            ▣
+          </span>
+
+          <span>
+            Projects
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="meetings"
         >
-          <span class="nav-icon">◷</span>
-          <span>Meetings</span>
+
+          <span class="nav-icon">
+            ◷
+          </span>
+
+          <span>
+            Meetings
+          </span>
+
         </button>
 
 
@@ -280,62 +359,113 @@
           COMPANY
         </p>
 
+
         <button
           class="nav-item"
           data-page="attendance"
         >
-          <span class="nav-icon">◉</span>
-          <span>Attendance</span>
+
+          <span class="nav-icon">
+            ◉
+          </span>
+
+          <span>
+            Attendance
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="leaves"
         >
-          <span class="nav-icon">☼</span>
-          <span>Leaves</span>
+
+          <span class="nav-icon">
+            ☼
+          </span>
+
+          <span>
+            Leaves
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="requests"
         >
-          <span class="nav-icon">✉</span>
-          <span>Requests</span>
+
+          <span class="nav-icon">
+            ✉
+          </span>
+
+          <span>
+            Requests
+          </span>
+
           <span
             class="notification-number"
             id="requestCount"
           >
             0
           </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="problems"
         >
-          <span class="nav-icon">!</span>
-          <span>Problems</span>
+
+          <span class="nav-icon">
+            !
+          </span>
+
+          <span>
+            Problems
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="ideas"
         >
-          <span class="nav-icon">✦</span>
-          <span>Ideas</span>
+
+          <span class="nav-icon">
+            ✦
+          </span>
+
+          <span>
+            Ideas
+          </span>
+
         </button>
+
 
         <button
           class="nav-item"
           data-page="analytics"
         >
-          <span class="nav-icon">↗</span>
-          <span>Analytics</span>
+
+          <span class="nav-icon">
+            ↗
+          </span>
+
+          <span>
+            Analytics
+          </span>
+
         </button>
 
       </nav>
 
+
+      <!-- SIDEBAR BOTTOM -->
 
       <div class="sidebar-bottom">
 
@@ -343,8 +473,15 @@
           class="nav-item"
           data-page="settings"
         >
-          <span class="nav-icon">⚙</span>
-          <span>Settings</span>
+
+          <span class="nav-icon">
+            ⚙
+          </span>
+
+          <span>
+            Settings
+          </span>
+
         </button>
 
 
@@ -352,8 +489,13 @@
           class="logout-button"
           id="logoutButton"
         >
+
           ↪
-          <span>Sign out</span>
+
+          <span>
+            Sign out
+          </span>
+
         </button>
 
 
@@ -382,6 +524,8 @@
     </aside>
 
 
+    <!-- MAIN -->
+
     <main class="main">
 
       <header class="topbar">
@@ -394,6 +538,7 @@
           >
             ☰
           </button>
+
 
           <div>
 
@@ -419,13 +564,18 @@
             ⌕
           </button>
 
+
           <button
             class="header-button notification-button"
             id="notificationButton"
           >
+
             ♢
+
             <span></span>
+
           </button>
+
 
           <div class="header-avatar">
             YK
@@ -436,10 +586,17 @@
       </header>
 
 
-      <section id="pageContent"></section>
+      <!-- PAGE CONTENT -->
+
+      <section
+        id="pageContent"
+      ></section>
+
 
     </main>
 
+
+    <!-- MODAL -->
 
     <div
       class="modal-background"
@@ -454,7 +611,11 @@
     </div>
 
 
-    <div id="toastContainer"></div>
+    <!-- TOAST -->
+
+    <div
+      id="toastContainer"
+    ></div>
 
   </div>
 
